@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Aqua Theme Dark Mode -->
+    <color name="aqua_primary">#26C6DA</color>
+    <color name="aqua_light">#1B263B</color>
+    <color name="aqua_dark">#80DEEA</color>
+    <color name="soft_cyan">#00838F</color>
+    <color name="light_teal">#26A69A</color>
+    
+    <!-- Glassmorphism Dark -->
+    <color name="glass_white">#26FFFFFF</color>
+    <color name="glass_white_dark">#1AFFFFFF</color>
+    <color name="glass_border">#33FFFFFF</color>
+    
+    <!-- Dark Mode Backgrounds -->
+    <color name="navy_dark">#0B132B</color>
+    <color name="navy_light">#1C2541</color>
+    
+    <color name="score_green">#81C784</color>
+    <color name="score_red">#E57373</color>
+</resources>
